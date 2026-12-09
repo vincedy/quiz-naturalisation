@@ -281,6 +281,35 @@ a.cchip{text-decoration:none;font-weight:700;transition:border-color .18s,color 
   .ihero .stores{display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:20px}
   .ihero .stores img.apple{height:52px}
   .ihero .stores img.google{height:77px;margin:-12px 0}
+  /* Before the test: the road that comes before the exam (years, C permit, requirements) is not
+     ours, and one app tracks it. Laid out like the References cards of the landing. */
+  .nextstep{background:var(--soft);border-top:1px solid var(--border)}
+  .nscard{max-width:640px;margin:0 auto;background:var(--bg);border:1px solid var(--border);
+    border-radius:var(--radius);padding:22px 24px;display:flex;flex-direction:column;gap:12px}
+  .nscard .nshead{display:flex;align-items:center;gap:14px}
+  .nscard .nsic{width:44px;height:44px;flex:none;border-radius:12px;background:var(--soft);
+    border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--red)}
+  .nscard .nsic svg{width:24px;height:24px;stroke:currentColor;stroke-width:1.7;fill:none;
+    stroke-linecap:round;stroke-linejoin:round}
+  .nscard .nsct{font-size:.74rem;text-transform:uppercase;letter-spacing:.07em;color:var(--red);font-weight:800}
+  .nscard .nswho{font-weight:800;font-size:1.08rem;line-height:1.25;letter-spacing:-.01em}
+  .nscard .nsby{font-size:.8rem;color:var(--muted)}
+  .nscard .nswhat{color:var(--muted);font-size:.93rem;line-height:1.55;margin:0;text-wrap:pretty}
+  .nextstep .nslead{text-align:center;color:var(--muted);max-width:600px;margin:0 auto 28px;
+    font-size:1rem;line-height:1.6;text-wrap:pretty}
+  .nscard .nspills{display:flex;flex-wrap:wrap;gap:6px}
+  .nscard .nspills .pill{font-size:.72rem;padding:3px 10px;white-space:normal}
+  /* what the two sides exchange, and who decides: the same size as the text, inside the card */
+  .nscard .nsnote{margin:2px 0 0;padding-top:12px;border-top:1px solid var(--border);color:var(--ink);
+    font-size:.93rem;line-height:1.55;text-wrap:pretty}
+  /* the link row of the References cards (.ref .alsorow there, scoped, so restated here) */
+  .nscard .nslink{display:flex;justify-content:space-between;align-items:baseline;gap:14px;margin-top:4px;
+    padding:11px 14px;border:1px solid var(--border);border-radius:10px;background:var(--bg);
+    text-decoration:none;transition:.16s}
+  .nscard .nslink:hover{border-color:var(--red);background:var(--soft)}
+  .nscard .nslink .n{font-weight:700;font-size:.92rem;color:var(--red)}
+  .nscard .nslink .d{font-size:.82rem;color:var(--muted);white-space:nowrap}
+  @media(max-width:520px){ .nscard{padding:20px 18px} .nscard .nslink{flex-direction:column;align-items:flex-start;gap:2px} }
 </style>
 </head>
 <body>
@@ -539,6 +568,21 @@ a.cchip{text-decoration:none;font-weight:700;transition:border-color .18s,color 
   </a>
   
 </div></div>
+
+<section class="block nextstep"><div class="wrap">
+  <h2 class="eyebrow">Before the test</h2>
+  <p class="nslead">Here you can prepare for every canton&#x27;s test, always for free. Years of residence and the requirements for applying are not covered on this site: if that is your question, another app deals with it.</p>
+  <div class="nscard">
+    <div class="nshead">
+      <span class="nsic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg></span>
+      <div><div class="nsct">Your road to citizenship</div><div class="nswho">Belong Switzerland</div><div class="nsby">Belong Europe ApS, Copenhagen</div></div>
+    </div>
+    <p class="nswhat">It tracks the requirements one at a time: years of residence, your permit, language level and time spent abroad, and shows you how far you still have to go.</p>
+    <div class="nspills"><span class="pill pill-type">iPhone and Android</span><span class="pill pill-type">Free to start, paid Pro version</span></div>
+    <p class="nsnote">We recommend each other: they send people here for the cantonal and communal questions, and we send people to them for the road before the test. Neither pays the other. On residence years and requirements, your commune and your canton have the final say.</p>
+    <a class="nslink" href="https://belongswiss.app/" target="_blank" rel="noopener"><span class="n">Belong Switzerland</span><span class="d">belongswiss.app &nearr;</span></a>
+  </div>
+</div></section>
 
 <footer class="site"><div class="wrap">
       <div class="fl"><a href="../landing.html">Home</a> &middot; <a href="../landing.html#press">Press</a> &middot; <a href="../landing.html#refs">References</a> &middot; <a href="../cantons/index.html">Cantons</a> &middot; <a href="../transparency.html">Transparency</a> &middot; <a href="../media-kit.html">Logos and images</a> &middot; <a href="../engineering.html">Engineering</a> &middot; <a href="../story.html">Our story</a> &middot; <a href="../privacy-policy.html">Privacy</a> &middot; <a href="../terms.html">Terms</a> &middot; <a href="../account-deletion.html">Data deletion</a> &middot; <a href="mailto:swisscitizenshiptest@gmail.com">Contact</a></div>

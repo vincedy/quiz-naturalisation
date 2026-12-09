@@ -281,6 +281,35 @@ a.cchip{text-decoration:none;font-weight:700;transition:border-color .18s,color 
   .ihero .stores{display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:20px}
   .ihero .stores img.apple{height:52px}
   .ihero .stores img.google{height:77px;margin:-12px 0}
+  /* Before the test: the road that comes before the exam (years, C permit, requirements) is not
+     ours, and one app tracks it. Laid out like the References cards of the landing. */
+  .nextstep{background:var(--soft);border-top:1px solid var(--border)}
+  .nscard{max-width:640px;margin:0 auto;background:var(--bg);border:1px solid var(--border);
+    border-radius:var(--radius);padding:22px 24px;display:flex;flex-direction:column;gap:12px}
+  .nscard .nshead{display:flex;align-items:center;gap:14px}
+  .nscard .nsic{width:44px;height:44px;flex:none;border-radius:12px;background:var(--soft);
+    border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--red)}
+  .nscard .nsic svg{width:24px;height:24px;stroke:currentColor;stroke-width:1.7;fill:none;
+    stroke-linecap:round;stroke-linejoin:round}
+  .nscard .nsct{font-size:.74rem;text-transform:uppercase;letter-spacing:.07em;color:var(--red);font-weight:800}
+  .nscard .nswho{font-weight:800;font-size:1.08rem;line-height:1.25;letter-spacing:-.01em}
+  .nscard .nsby{font-size:.8rem;color:var(--muted)}
+  .nscard .nswhat{color:var(--muted);font-size:.93rem;line-height:1.55;margin:0;text-wrap:pretty}
+  .nextstep .nslead{text-align:center;color:var(--muted);max-width:600px;margin:0 auto 28px;
+    font-size:1rem;line-height:1.6;text-wrap:pretty}
+  .nscard .nspills{display:flex;flex-wrap:wrap;gap:6px}
+  .nscard .nspills .pill{font-size:.72rem;padding:3px 10px;white-space:normal}
+  /* what the two sides exchange, and who decides: the same size as the text, inside the card */
+  .nscard .nsnote{margin:2px 0 0;padding-top:12px;border-top:1px solid var(--border);color:var(--ink);
+    font-size:.93rem;line-height:1.55;text-wrap:pretty}
+  /* the link row of the References cards (.ref .alsorow there, scoped, so restated here) */
+  .nscard .nslink{display:flex;justify-content:space-between;align-items:baseline;gap:14px;margin-top:4px;
+    padding:11px 14px;border:1px solid var(--border);border-radius:10px;background:var(--bg);
+    text-decoration:none;transition:.16s}
+  .nscard .nslink:hover{border-color:var(--red);background:var(--soft)}
+  .nscard .nslink .n{font-weight:700;font-size:.92rem;color:var(--red)}
+  .nscard .nslink .d{font-size:.82rem;color:var(--muted);white-space:nowrap}
+  @media(max-width:520px){ .nscard{padding:20px 18px} .nscard .nslink{flex-direction:column;align-items:flex-start;gap:2px} }
 </style>
 </head>
 <body>
@@ -539,6 +568,21 @@ a.cchip{text-decoration:none;font-weight:700;transition:border-color .18s,color 
   </a>
   
 </div></div>
+
+<section class="block nextstep"><div class="wrap">
+  <h2 class="eyebrow">Vor dem Test</h2>
+  <p class="nslead">Hier bereiten Sie sich auf den Test jedes Kantons vor, immer kostenlos. Die Aufenthaltsjahre und die Voraussetzungen für das Gesuch behandelt diese Website nicht: Wenn Ihre Frage das betrifft, kümmert sich eine andere App darum.</p>
+  <div class="nscard">
+    <div class="nshead">
+      <span class="nsic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg></span>
+      <div><div class="nsct">Der Weg zur Einbürgerung</div><div class="nswho">Belong Switzerland</div><div class="nsby">Belong Europe ApS, Kopenhagen</div></div>
+    </div>
+    <p class="nswhat">Die App behält die Voraussetzungen einzeln im Blick: die Aufenthaltsjahre, die Bewilligung, das Sprachniveau und die Zeit im Ausland, und zeigt Ihnen, was noch fehlt.</p>
+    <div class="nspills"><span class="pill pill-type">iPhone und Android</span><span class="pill pill-type">Auf Englisch</span><span class="pill pill-type">Kostenloser Einstieg, Pro kostenpflichtig</span></div>
+    <p class="nsnote">Wir verweisen aufeinander: Belong schickt Leserinnen und Leser für die kantonalen und kommunalen Fragen hierher, wir schicken sie für den Weg vor dem Test zu Belong. Keiner bezahlt den anderen. Bei Aufenthaltsjahren und Voraussetzungen haben Ihre Gemeinde und Ihr Kanton das letzte Wort.</p>
+    <a class="nslink" href="https://belongswiss.app/" target="_blank" rel="noopener"><span class="n">Belong Switzerland</span><span class="d">belongswiss.app &nearr;</span></a>
+  </div>
+</div></section>
 
 <footer class="site"><div class="wrap">
       <div class="fl"><a href="../../de/landing.html">Start</a> &middot; <a href="../../de/landing.html#press">Presse</a> &middot; <a href="../../de/landing.html#refs">Referenzen</a> &middot; <a href="../../cantons/de/index.html">Kantone</a> &middot; <a href="../../de/transparency.html">Transparenz</a> &middot; <a href="../../de/media-kit.html">Logos und Bilder</a> &middot; <a href="../../de/engineering.html">Technik</a> &middot; <a href="../../de/story.html">Unsere Geschichte</a> &middot; <a href="../../de/privacy-policy.html">Datenschutz</a> &middot; <a href="../../de/terms.html">Nutzungsbedingungen</a> &middot; <a href="../../de/account-deletion.html">Datenl&ouml;schung</a> &middot; <a href="mailto:swisscitizenshiptest@gmail.com">Kontakt</a></div>
